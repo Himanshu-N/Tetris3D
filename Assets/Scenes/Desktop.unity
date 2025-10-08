@@ -755,7 +755,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   knob: {fileID: 1723277971}
-  maxDistance: 200
+  maxDistance: 40
   pixelsPerUnit: 10
   recoilSpeed: 8
   blockSpawner: {fileID: 293602499}
